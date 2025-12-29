@@ -1,0 +1,33 @@
+# Core backend
+fastapi
+uvicorn
+
+# Environment variables
+python-dotenv
+
+# MongoDB
+pymongo
+
+# PDF processing
+pypdf
+PyMuPDF
+
+# Embeddings & similarity
+sentence-transformers
+torch
+
+# LangChain (agent + tools)
+langchain
+langchain-core
+langchain-community
+langchain-classic
+
+# Google Gemini
+langchain-google-genai
+google-generativeai
+
+# Tavily web search
+langchain-tavily
+
+# Utilities
+pydantic
